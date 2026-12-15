@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Leo (Navruz) 👋
+# Hi there, I'm Navruz (Leo) 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Full-Stack+%26+DevOps+Engineer;React+%7C+Next.js+%7C+Node.js;Docker+%7C+Linux+%7C+Nginx;Always+learning+new+things+%F0%9F%9A%80)](https://git.io/typing-svg)
 
